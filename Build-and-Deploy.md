@@ -1,4 +1,4 @@
-## To prepare component for deployment ##
+## Prepare component for deployment
 
 1) Update the version in the package.json file in the component's directory you want
    to publish or create package.json file if it does not exist.
@@ -23,7 +23,7 @@ Components names are based on ``export.config.json``
 
 3) Add the component to ``export.config.json``
 
-## To deploy the component to npm ##
+## Deploy the component to npm
 
 1) Build the project
 
@@ -43,7 +43,7 @@ cd build/Button
 npm publish --access public
 ```
 
-## To test the component before deployment ##
+## Test the component before deployment
 You can pack the component and install it locally to ensure that everything works as
 expected. To do so, navigate to the component in the build directory
 and run 'npm pack'
